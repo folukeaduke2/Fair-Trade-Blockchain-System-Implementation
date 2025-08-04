@@ -5,6 +5,11 @@ authors = []
 telemetry = true
 cache_dir = './.cache'
 requirements = []
+[contracts.community-development]
+path = 'contracts/community-development.clar'
+clarity_version = 2
+epoch = 2.5
+
 [contracts.farmer-cooperative]
 path = 'contracts/farmer-cooperative.clar'
 clarity_version = 2
